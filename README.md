@@ -14,7 +14,7 @@ Cada diskette es un proyecto. Toca uno para abrirlo.
 <br>
 <a name="escena-stivenlux"><img src="assets/escena-stivenlux.svg" width="100%" alt="Una lámpara se enciende sobre una página web."></a>
 
-[Ver la web](https://stivenlux.com) o [ver el código](https://github.com/ramirezlealjhonatanstiven1112-ux/stivenlux)
+[Ver la web](https://stivenlux.com)
 </details>
 
 <details>
